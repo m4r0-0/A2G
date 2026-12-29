@@ -54,7 +54,8 @@ padding: 10px 25px;
 }
 .podlinki:hover{
 color: lime;
-background-color: rgb(0, 0, 0);
+background-image: url(komputeryyy.jpg);
+background-repeat: no-repeat;
 border: 2px solid white;
 }
 #uslugi, #uslugi tr, #uslugi td{
